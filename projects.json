@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "owner": "Jingyuan-Zheng",
+  "projects": [
+    {
+      "name": "Text Tray",
+      "repository": "https://github.com/Jingyuan-Zheng/TextTray",
+      "category": "native-macos",
+      "distribution": "app"
+    },
+    {
+      "name": "Translate Document Quick Action",
+      "repository": "https://github.com/Jingyuan-Zheng/translate-document-quick-action",
+      "category": "native-macos",
+      "distribution": "finder-quick-actions"
+    },
+    {
+      "name": "Mac Lite Translator for TranslateGemma",
+      "repository": "https://github.com/Jingyuan-Zheng/Mac-Lite-Translator_TranslateGemma",
+      "category": "native-macos",
+      "distribution": "app-and-shortcuts"
+    },
+    {
+      "name": "ABC Custom Keyboard",
+      "repository": "https://github.com/Jingyuan-Zheng/ABC-Custom-Keyboard",
+      "category": "native-macos",
+      "distribution": "input-source"
+    },
+    {
+      "name": "The Little Dict for macOS",
+      "repository": "https://github.com/Jingyuan-Zheng/The-Little-Dict-macOS",
+      "category": "native-macos",
+      "distribution": "dictionary-package"
+    },
+    {
+      "name": "No New Tab",
+      "repository": "https://github.com/Jingyuan-Zheng/No-New-Tab",
+      "category": "browser-companion",
+      "distribution": "userscript"
+    }
+  ]
+}

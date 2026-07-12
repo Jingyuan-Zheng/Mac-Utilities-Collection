@@ -1,0 +1,42 @@
+# Mac Utilities Collection
+
+A curated collection of small, practical macOS tools built and maintained by [Jingyuan Zheng](https://github.com/Jingyuan-Zheng).
+
+These projects focus on everyday friction: temporary text work, Finder automation, private local translation, multilingual typing, native dictionary lookup, and calmer web browsing. Each tool lives in its own repository so it can be downloaded, used, and maintained independently.
+
+[简体中文](README.zh-CN.md)
+
+## Native macOS Tools
+
+| Project | What it helps you do | Format | Get it |
+| --- | --- | --- | --- |
+| [Text Tray](https://github.com/Jingyuan-Zheng/TextTray) | Quickly view, edit, count, clean, translate, and save temporary text without opening a full editor. | Native macOS app | [Latest release](https://github.com/Jingyuan-Zheng/TextTray/releases/latest) |
+| [Translate Document Quick Action](https://github.com/Jingyuan-Zheng/translate-document-quick-action) | Translate documents, PDFs, and images from Finder; also transcribe media, resize images, and create searchable PDFs. | Finder Quick Actions + native app | [Latest release](https://github.com/Jingyuan-Zheng/translate-document-quick-action/releases/latest) |
+| [Mac Lite Translator for TranslateGemma](https://github.com/Jingyuan-Zheng/Mac-Lite-Translator_TranslateGemma) | Translate selected text locally on Apple Silicon with a reusable TranslateGemma MLX model. | Native macOS app + Shortcuts | [Source and setup](https://github.com/Jingyuan-Zheng/Mac-Lite-Translator_TranslateGemma#readme) |
+| [ABC Custom Keyboard](https://github.com/Jingyuan-Zheng/ABC-Custom-Keyboard) | Keep the standard US layout while adding mnemonic access to European characters, Greek, pinyin tones, math, and technical symbols. | macOS input source | [Latest release](https://github.com/Jingyuan-Zheng/ABC-Custom-Keyboard/releases/latest) |
+| [The Little Dict for macOS](https://github.com/Jingyuan-Zheng/The-Little-Dict-macOS) | Use The Little Dict through macOS Dictionary, Spotlight, and three-finger Look Up. | Apple Dictionary package | [Project page](https://github.com/Jingyuan-Zheng/The-Little-Dict-macOS#readme) |
+
+## Browser Companion
+
+| Project | What it helps you do | Format | Get it |
+| --- | --- | --- | --- |
+| [No New Tab](https://github.com/Jingyuan-Zheng/No-New-Tab) | Keep supported sites in the current tab instead of letting them force-open new tabs. | Userscript | [Install from GitHub](https://github.com/Jingyuan-Zheng/No-New-Tab/raw/main/no_new_tab.user.js) |
+
+## Choose by Task
+
+- **Work with temporary text:** [Text Tray](https://github.com/Jingyuan-Zheng/TextTray)
+- **Process files from Finder:** [Translate Document Quick Action](https://github.com/Jingyuan-Zheng/translate-document-quick-action)
+- **Translate privately with a local model:** [Mac Lite Translator for TranslateGemma](https://github.com/Jingyuan-Zheng/Mac-Lite-Translator_TranslateGemma)
+- **Type multilingual and academic symbols:** [ABC Custom Keyboard](https://github.com/Jingyuan-Zheng/ABC-Custom-Keyboard)
+- **Use a native offline dictionary:** [The Little Dict for macOS](https://github.com/Jingyuan-Zheng/The-Little-Dict-macOS)
+- **Reduce unwanted browser tabs:** [No New Tab](https://github.com/Jingyuan-Zheng/No-New-Tab)
+
+## Installation and Safety
+
+Requirements and installation steps differ by project. Follow the README and release notes in the linked repository before installing. Some downloadable apps are distributed outside the Mac App Store and may not be notarized; review the source and project-specific instructions if macOS blocks them.
+
+## About This Repository
+
+This repository is an index, not a monorepo. Bugs, feature requests, and contributions should be opened in the repository for the relevant tool. The machine-readable list in [`projects.json`](projects.json) can be used to build other indexes or check links.
+
+Individual projects have their own licenses and notices. This collection's original text and metadata are available under the [MIT License](LICENSE).
