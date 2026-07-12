@@ -21,6 +21,12 @@
       "distribution": "app-and-shortcuts"
     },
     {
+      "name": "MixTeX LaTeX OCR for macOS",
+      "repository": "https://github.com/Jingyuan-Zheng/MixTeX-Latex-OCR-MacOS",
+      "category": "native-macos",
+      "distribution": "adapted-app"
+    },
+    {
       "name": "ABC Custom Keyboard",
       "repository": "https://github.com/Jingyuan-Zheng/ABC-Custom-Keyboard",
       "category": "native-macos",
@@ -33,10 +39,28 @@
       "distribution": "dictionary-package"
     },
     {
+      "name": "Ġabra Maltese Dictionary for macOS",
+      "repository": "https://github.com/Jingyuan-Zheng/gabra-maltese-macos-dictionary",
+      "category": "native-macos",
+      "distribution": "dictionary-package"
+    },
+    {
+      "name": "BewlyBewly for Safari",
+      "repository": "https://github.com/Jingyuan-Zheng/BewlyBewly_Safari",
+      "category": "browser-companion",
+      "distribution": "adapted-safari-extension"
+    },
+    {
       "name": "No New Tab",
       "repository": "https://github.com/Jingyuan-Zheng/No-New-Tab",
       "category": "browser-companion",
       "distribution": "userscript"
+    },
+    {
+      "name": "dmg-maker",
+      "repository": "https://github.com/Jingyuan-Zheng/dmg-maker",
+      "category": "developer-tool",
+      "distribution": "bash-script"
     }
   ]
 }
