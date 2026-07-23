@@ -2,7 +2,7 @@
 
 A curated collection of small, practical macOS tools built, adapted, and maintained by [Jingyuan Zheng](https://github.com/Jingyuan-Zheng).
 
-These projects focus on everyday friction: temporary text work, Finder automation, private local translation, multilingual typing, native dictionary lookup, and calmer web browsing. Each tool lives in its own repository so it can be downloaded, used, and maintained independently.
+These projects focus on everyday friction: temporary text work, Finder automation, private local translation, multilingual typing, native dictionary lookup, browser readability, conversation export, and calmer web browsing. Each tool lives in its own repository so it can be downloaded, used, and maintained independently.
 
 [简体中文](README.zh-CN.md)
 
@@ -23,7 +23,9 @@ These projects focus on everyday friction: temporary text work, Finder automatio
 | Project | What it helps you do | Format | Get it |
 | --- | --- | --- | --- |
 | [BewlyBewly for Safari](https://github.com/Jingyuan-Zheng/BewlyBewly_Safari) | Use the BewlyBewly Bilibili interface redesign as a packaged Safari extension. | Safari extension adaptation | [Latest release](https://github.com/Jingyuan-Zheng/BewlyBewly_Safari/releases/latest) |
+| [Safari CJK Font Fallback Fix](https://github.com/Jingyuan-Zheng/Safari-CJK-Font-Fallback-Fix) | Fix incorrect Song/Ming font fallback on Chinese webpages while preserving sites that intentionally use serif Chinese fonts. | Safari user stylesheet | [Source and installation](https://github.com/Jingyuan-Zheng/Safari-CJK-Font-Fallback-Fix#readme) |
 | [No New Tab](https://github.com/Jingyuan-Zheng/No-New-Tab) | Keep supported sites in the current tab instead of letting them force-open new tabs. | Userscript | [Install from GitHub](https://github.com/Jingyuan-Zheng/No-New-Tab/raw/main/no_new_tab.user.js) |
+| [ChatGPT to Markdown UserScript](https://github.com/Jingyuan-Zheng/ChatGPT-To-Markdown-UserScript) | Export ChatGPT conversations to standard Markdown while preserving code, formulas, and links. | Userscript | [Install from Greasy Fork](https://greasyfork.org/scripts/529601) |
 
 ## Developer Tool
 
@@ -41,7 +43,9 @@ These projects focus on everyday friction: temporary text work, Finder automatio
 - **Use a native offline dictionary:** [The Little Dict for macOS](https://github.com/Jingyuan-Zheng/The-Little-Dict-macOS)
 - **Look up Maltese words natively:** [Ġabra Maltese Dictionary for macOS](https://github.com/Jingyuan-Zheng/gabra-maltese-macos-dictionary)
 - **Use BewlyBewly in Safari:** [BewlyBewly for Safari](https://github.com/Jingyuan-Zheng/BewlyBewly_Safari)
+- **Fix inconsistent Chinese fonts in Safari:** [Safari CJK Font Fallback Fix](https://github.com/Jingyuan-Zheng/Safari-CJK-Font-Fallback-Fix)
 - **Reduce unwanted browser tabs:** [No New Tab](https://github.com/Jingyuan-Zheng/No-New-Tab)
+- **Archive ChatGPT conversations as Markdown:** [ChatGPT to Markdown UserScript](https://github.com/Jingyuan-Zheng/ChatGPT-To-Markdown-UserScript)
 - **Package a macOS app as a custom DMG:** [dmg-maker](https://github.com/Jingyuan-Zheng/dmg-maker)
 
 ## Installation and Safety

@@ -51,8 +51,20 @@
       "distribution": "adapted-safari-extension"
     },
     {
+      "name": "Safari CJK Font Fallback Fix",
+      "repository": "https://github.com/Jingyuan-Zheng/Safari-CJK-Font-Fallback-Fix",
+      "category": "browser-companion",
+      "distribution": "safari-user-stylesheet"
+    },
+    {
       "name": "No New Tab",
       "repository": "https://github.com/Jingyuan-Zheng/No-New-Tab",
+      "category": "browser-companion",
+      "distribution": "userscript"
+    },
+    {
+      "name": "ChatGPT to Markdown UserScript",
+      "repository": "https://github.com/Jingyuan-Zheng/ChatGPT-To-Markdown-UserScript",
       "category": "browser-companion",
       "distribution": "userscript"
     },

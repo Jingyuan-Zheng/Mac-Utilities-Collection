@@ -2,7 +2,7 @@
 
 这是 [Jingyuan Zheng](https://github.com/Jingyuan-Zheng) 开发、适配和维护的实用 macOS 小工具集合。
 
-这些项目主要解决日常使用中的小麻烦：临时处理文本、在 Finder 中批量处理文件、本地翻译、多语言输入、系统原生词典查词，以及减少浏览器里不必要的新标签页。每个工具保留独立仓库，方便分别下载、使用和维护。
+这些项目主要解决日常使用中的小麻烦：临时处理文本、在 Finder 中批量处理文件、本地翻译、多语言输入、系统原生词典查词、改善网页阅读、导出对话，以及减少浏览器里不必要的新标签页。每个工具保留独立仓库，方便分别下载、使用和维护。
 
 [English README](README.md)
 
@@ -23,7 +23,9 @@
 | 项目 | 用途 | 形式 | 获取 |
 | --- | --- | --- | --- |
 | [BewlyBewly for Safari](https://github.com/Jingyuan-Zheng/BewlyBewly_Safari) | 在 Safari 中使用经过打包适配的 BewlyBewly B 站界面优化扩展。 | Safari 扩展适配版 | [最新 Release](https://github.com/Jingyuan-Zheng/BewlyBewly_Safari/releases/latest) |
+| [Safari 中文字体回退修复](https://github.com/Jingyuan-Zheng/Safari-CJK-Font-Fallback-Fix) | 修复中文网页意外回退成宋体的问题，同时保留网站真正需要的中文衬线字体。 | Safari 用户样式表 | [源码与安装说明](https://github.com/Jingyuan-Zheng/Safari-CJK-Font-Fallback-Fix#readme) |
 | [No New Tab](https://github.com/Jingyuan-Zheng/No-New-Tab) | 阻止已支持的网站强制打开新标签页，让链接留在当前标签页。 | Userscript 脚本 | [从 GitHub 安装](https://github.com/Jingyuan-Zheng/No-New-Tab/raw/main/no_new_tab.user.js) |
+| [ChatGPT 对话导出 Markdown](https://github.com/Jingyuan-Zheng/ChatGPT-To-Markdown-UserScript) | 把 ChatGPT 对话导出为标准 Markdown，并保留代码、公式和链接。 | Userscript 脚本 | [从 Greasy Fork 安装](https://greasyfork.org/zh-CN/scripts/529601) |
 
 ## 开发者工具
 
@@ -41,7 +43,9 @@
 - **使用系统原生离线词典：** [The Little Dict for macOS](https://github.com/Jingyuan-Zheng/The-Little-Dict-macOS)
 - **原生查询马耳他语：** [Ġabra Maltese Dictionary for macOS](https://github.com/Jingyuan-Zheng/gabra-maltese-macos-dictionary)
 - **在 Safari 使用 BewlyBewly：** [BewlyBewly for Safari](https://github.com/Jingyuan-Zheng/BewlyBewly_Safari)
+- **修复 Safari 中文字体混乱：** [Safari 中文字体回退修复](https://github.com/Jingyuan-Zheng/Safari-CJK-Font-Fallback-Fix)
 - **减少浏览器里不必要的新标签页：** [No New Tab](https://github.com/Jingyuan-Zheng/No-New-Tab)
+- **把 ChatGPT 对话存成 Markdown：** [ChatGPT 对话导出 Markdown](https://github.com/Jingyuan-Zheng/ChatGPT-To-Markdown-UserScript)
 - **把 macOS App 打包成自定义 DMG：** [dmg-maker](https://github.com/Jingyuan-Zheng/dmg-maker)
 
 ## 安装与安全
