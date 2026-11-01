@@ -3,6 +3,60 @@
   "owner": "Jingyuan-Zheng",
   "projects": [
     {
+      "name": "Archive Peek",
+      "repository": "https://github.com/Jingyuan-Zheng/Archive-Peek",
+      "category": "native-macos",
+      "distribution": "quick-look-extension"
+    },
+    {
+      "name": "Auto Filename Helper",
+      "repository": "https://github.com/Jingyuan-Zheng/AutoFilenameHelper",
+      "category": "native-macos",
+      "distribution": "app-and-shortcuts"
+    },
+    {
+      "name": "Compare Files Viewer",
+      "repository": "https://github.com/Jingyuan-Zheng/CompareFilesViewer",
+      "category": "native-macos",
+      "distribution": "app-and-shortcuts"
+    },
+    {
+      "name": "Display Layout",
+      "repository": "https://github.com/Jingyuan-Zheng/DisplayLayout",
+      "category": "native-macos",
+      "distribution": "app"
+    },
+    {
+      "name": "Icon Finder",
+      "repository": "https://github.com/Jingyuan-Zheng/macos-icon-finder",
+      "category": "native-macos",
+      "distribution": "app"
+    },
+    {
+      "name": "Mac Lite Translator for TranslateGemma",
+      "repository": "https://github.com/Jingyuan-Zheng/Mac-Lite-Translator_TranslateGemma",
+      "category": "native-macos",
+      "distribution": "app-and-shortcuts"
+    },
+    {
+      "name": "MacHunt SwiftUI",
+      "repository": "https://github.com/Jingyuan-Zheng/MacHunt_SwiftUI",
+      "category": "native-macos",
+      "distribution": "app-and-cli"
+    },
+    {
+      "name": "MixTeX LaTeX OCR for macOS",
+      "repository": "https://github.com/Jingyuan-Zheng/MixTeX-Latex-OCR-MacOS",
+      "category": "native-macos",
+      "distribution": "adapted-app"
+    },
+    {
+      "name": "PDF Page Extractor",
+      "repository": "https://github.com/Jingyuan-Zheng/PDF-Page-Extractor",
+      "category": "native-macos",
+      "distribution": "app-and-finder-quick-actions"
+    },
+    {
       "name": "Text Tray",
       "repository": "https://github.com/Jingyuan-Zheng/TextTray",
       "category": "native-macos",
@@ -15,34 +69,40 @@
       "distribution": "finder-quick-actions"
     },
     {
-      "name": "Mac Lite Translator for TranslateGemma",
-      "repository": "https://github.com/Jingyuan-Zheng/Mac-Lite-Translator_TranslateGemma",
+      "name": "View Media Info",
+      "repository": "https://github.com/Jingyuan-Zheng/View-Media-Info",
+      "category": "native-macos",
+      "distribution": "app-and-finder-quick-actions"
+    },
+    {
+      "name": "What File Is This",
+      "repository": "https://github.com/Jingyuan-Zheng/What-File-Is-This",
       "category": "native-macos",
       "distribution": "app-and-shortcuts"
     },
     {
-      "name": "MixTeX LaTeX OCR for macOS",
-      "repository": "https://github.com/Jingyuan-Zheng/MixTeX-Latex-OCR-MacOS",
-      "category": "native-macos",
+      "name": "Fast Translate — Hot Reload Edition",
+      "repository": "https://github.com/Jingyuan-Zheng/fast-translate-hot-reload",
+      "category": "linux-desktop",
+      "distribution": "adapted-gnome-extension"
+    },
+    {
+      "name": "LiveCaptions Nemotron",
+      "repository": "https://github.com/Jingyuan-Zheng/LiveCaptions-Nemotron",
+      "category": "linux-desktop",
       "distribution": "adapted-app"
     },
     {
-      "name": "ABC Custom Keyboard",
-      "repository": "https://github.com/Jingyuan-Zheng/ABC-Custom-Keyboard",
-      "category": "native-macos",
-      "distribution": "input-source"
+      "name": "Omdrop Desktop",
+      "repository": "https://github.com/Jingyuan-Zheng/omdrop-desktop",
+      "category": "linux-desktop",
+      "distribution": "gnome-and-nautilus-frontend"
     },
     {
-      "name": "The Little Dict for macOS",
-      "repository": "https://github.com/Jingyuan-Zheng/The-Little-Dict-macOS",
-      "category": "native-macos",
-      "distribution": "dictionary-package"
-    },
-    {
-      "name": "Ġabra Maltese Dictionary for macOS",
-      "repository": "https://github.com/Jingyuan-Zheng/gabra-maltese-macos-dictionary",
-      "category": "native-macos",
-      "distribution": "dictionary-package"
+      "name": "Vicinae Local MDict",
+      "repository": "https://github.com/Jingyuan-Zheng/vicinae-local-mdict",
+      "category": "linux-desktop",
+      "distribution": "launcher-extension"
     },
     {
       "name": "BewlyBewly for Safari",
@@ -51,10 +111,10 @@
       "distribution": "adapted-safari-extension"
     },
     {
-      "name": "Safari CJK Font Fallback Fix",
-      "repository": "https://github.com/Jingyuan-Zheng/Safari-CJK-Font-Fallback-Fix",
+      "name": "ChatGPT to Markdown UserScript",
+      "repository": "https://github.com/Jingyuan-Zheng/ChatGPT-To-Markdown-UserScript",
       "category": "browser-companion",
-      "distribution": "safari-user-stylesheet"
+      "distribution": "userscript"
     },
     {
       "name": "No New Tab",
@@ -63,16 +123,76 @@
       "distribution": "userscript"
     },
     {
-      "name": "ChatGPT to Markdown UserScript",
-      "repository": "https://github.com/Jingyuan-Zheng/ChatGPT-To-Markdown-UserScript",
+      "name": "Safari CJK Font Fallback Fix",
+      "repository": "https://github.com/Jingyuan-Zheng/Safari-CJK-Font-Fallback-Fix",
       "category": "browser-companion",
-      "distribution": "userscript"
+      "distribution": "safari-user-stylesheet"
+    },
+    {
+      "name": "ABC Custom Keyboard",
+      "repository": "https://github.com/Jingyuan-Zheng/ABC-Custom-Keyboard",
+      "category": "dictionary-and-input",
+      "distribution": "input-source"
+    },
+    {
+      "name": "The Little Dict for macOS",
+      "repository": "https://github.com/Jingyuan-Zheng/The-Little-Dict-macOS",
+      "category": "dictionary-and-input",
+      "distribution": "dictionary-package"
+    },
+    {
+      "name": "Ġabra Maltese Dictionary",
+      "repository": "https://github.com/Jingyuan-Zheng/gabra-maltese-dictionary",
+      "category": "dictionary-and-input",
+      "distribution": "mdx-and-dictionary-package"
+    },
+    {
+      "name": "Eject Disk Images",
+      "repository": "https://github.com/Jingyuan-Zheng/Eject-Disk-Images",
+      "category": "file-automation",
+      "distribution": "shortcut-and-applescript"
+    },
+    {
+      "name": "Finder Folder Sizes",
+      "repository": "https://github.com/Jingyuan-Zheng/finder-folder-sizes",
+      "category": "file-automation",
+      "distribution": "python-cli-and-quick-action"
+    },
+    {
+      "name": "Gallery Organizer",
+      "repository": "https://github.com/Jingyuan-Zheng/gallery-organizer",
+      "category": "file-automation",
+      "distribution": "web-cli-and-tui"
     },
     {
       "name": "dmg-maker",
       "repository": "https://github.com/Jingyuan-Zheng/dmg-maker",
       "category": "developer-tool",
       "distribution": "bash-script"
+    },
+    {
+      "name": "MDX to macOS Dictionary Skill",
+      "repository": "https://github.com/Jingyuan-Zheng/mdx-to-macos-dictionary-skill",
+      "category": "developer-tool",
+      "distribution": "agent-skill"
+    },
+    {
+      "name": "SpotlightShell",
+      "repository": "https://github.com/Jingyuan-Zheng/SpotlightShell",
+      "category": "developer-tool",
+      "distribution": "app-intents"
+    },
+    {
+      "name": "Apple-Style Web Clock Widget",
+      "repository": "https://github.com/Jingyuan-Zheng/apple-style-web-clock-widget",
+      "category": "web-project",
+      "distribution": "web-component"
+    },
+    {
+      "name": "Liquid Stack",
+      "repository": "https://github.com/Jingyuan-Zheng/Liquid-Stack",
+      "category": "web-project",
+      "distribution": "hugo-template"
     }
   ]
 }
