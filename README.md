@@ -23,6 +23,7 @@ The collection covers macOS, Linux, browsers and the web. Each project has its o
 | [Translate Document Quick Action](https://github.com/Jingyuan-Zheng/translate-document-quick-action) | Translate documents, PDFs, and images from Finder; also transcribe media, resize images, and create searchable PDFs. | Finder Quick Actions + native app | [Latest release](https://github.com/Jingyuan-Zheng/translate-document-quick-action/releases/latest) |
 | [View Media Info](https://github.com/Jingyuan-Zheng/View-Media-Info) | Inspect photo, video, audio and Live Photo metadata without modifying the source files. | Native app + Finder Quick Action | [Source and setup](https://github.com/Jingyuan-Zheng/View-Media-Info#readme) |
 | [What File Is This](https://github.com/Jingyuan-Zheng/What-File-Is-This) | View AI file-analysis results delivered by a Finder Shortcut. | Native result viewer | [Source and setup](https://github.com/Jingyuan-Zheng/What-File-Is-This#readme) |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - |
 
 ## Linux Desktop Tools
 
